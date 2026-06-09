@@ -1,0 +1,51 @@
+IT-Operations-Home-Lab/
+│
+├── README.md
+├── docs/
+│   ├── overview.md
+│   ├── home-lab-setup.md
+│   ├── network-diagram.png
+│   ├── system-specs.md
+│
+├── troubleshooting/
+│   ├── README.md
+│   ├── no-power-issues.md
+│   ├── slow-computer.md
+│   ├── no-internet.md
+│   ├── blue-screen-errors.md
+│   ├── printer-issues.md
+│
+├── helpdesk-tickets/
+│   ├── README.md
+│   ├── ticket-001-password-reset.md
+│   ├── ticket-002-email-not-syncing.md
+│   ├── ticket-003-software-installation.md
+│   ├── ticket-004-network-access-denied.md
+│
+├── windows-admin/
+│   ├── user-management.md
+│   ├── disk-cleanup-and-optimization.md
+│   ├── event-viewer-troubleshooting.md
+│   ├── firewall-basics.md
+│
+├── networking/
+│   ├── ip-addressing-basics.md
+│   ├── dns-troubleshooting.md
+│   ├── router-configuration-notes.md
+│   ├── common-network-ports.md
+│
+├── security/
+│   ├── password-best-practices.md
+│   ├── malware-removal-checklist.md
+│   ├── phishing-identification.md
+│   ├── windows-defender-guide.md
+│
+├── scripts/
+│   ├── system-health-check.py
+│   ├── user-account-audit.ps1
+│   ├── disk-space-report.py
+│
+└── assets/
+    ├── screenshots/
+    ├── diagrams/
+    └── logs/
